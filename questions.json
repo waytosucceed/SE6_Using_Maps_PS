@@ -1,0 +1,314 @@
+{
+  "heading": "Using Maps",
+  "topics": [
+    {
+        "heading": "Using Maps",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Two buses start from the opposite points of a main road, 150 kms apart. The first bus runs for 25 kms and takes a right turn and then runs for 15 kms. It then turns left and runs for another 25 kms and takes the direction back to reach the main road. In the meantime, due to a minor breakdown, the other bus has run only 35 kms along the main road. What would be the distance between the two buses at this point?"],
+    "options": [
+      { "text": "65 kms" },
+      { "text": "75 kms" },
+      { "text": "80 kms" },
+      { "text": "85 kms" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["X and Y start moving towards each other from two places 200 m apart. After walking 60 m, B turns left and goes 20 m, then he turns right and goes 40 m. He then turns right again and comes back to the road on which he had started walking. If A and B walk with the same speed, what is the distance between them now?"],
+    "options": [
+      { "text": "20 m" },
+      { "text": "30 m" },
+      { "text": "40 m" },
+      { "text": "50 m" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["If A is to the south of B and C is to the east of B, in what direction is A with respect to C?"],
+    "options": [
+      { "text": "North-east" },
+      { "text": "North-west" },
+      { "text": "South-east" },
+      { "text": "South-west" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": ["A is 40 m South-west of B. C is 40 m South-east of B. Then, C is in which direction of A?"],
+    "options": [
+      { "text": "East" },
+      { "text": "West" },
+      { "text": "North-east" },
+      { "text": "South" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["There are four towns P, Q, R and T. Q is to the South-west of P, R is to the east of Q and south-east of P, and T is to the north of R in line with QP. In which direction of P is T located?"],
+    "options": [
+      { "text": "South-east" },
+      { "text": "North" },
+      { "text": "North-east" },
+      { "text": "East" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Ravi wants to go to the university. He starts from his home which is in the East and comes to a crossing. The road to the left ends in a theatre, straight ahead is the hospital. In which direction is the university?"],
+    "options": [
+      { "text": "North" },
+      { "text": "South" },
+      { "text": "East" },
+      { "text": "West" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["Of the six members of a panel sitting in a row, A is to the left of D, but on the right of E. C is on the right of X, but is on the left of B who is to the left of F. Which two members are sitting right in the middle?"],
+    "options": [
+      { "text": "A and C" },
+      { "text": "C and B" },
+      { "text": "D and B" },
+      { "text": "D and C" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": ["A, B, C and D are playing cards. A and B are partners. D faces towards North. If A faces towards West, then who faces towards South?"],
+    "options": [
+      { "text": "B" },
+      { "text": "C" },
+      { "text": "D" },
+      { "text": "Data inadequate" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["P, Q, R and S are playing a game of carrom. P, R and S, Q are partners. S is to the right of R who is facing west. Then, Q is facing"],
+    "options": [
+      { "text": "North" },
+      { "text": "South" },
+      { "text": "East" },
+      { "text": "West" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["The town of Paranda is located on Green Lake. The town of Akram is west of Paranda. Tokhada is east of Akram but west of Paranda. Kakran is east of Bopri but west of Tokhada and Akram. If they are all in the same district, which town is the farthest west?"],
+    "options": [
+      { "text": "Paranda" },
+      { "text": "Kakran" },
+      { "text": "Akram" },
+      { "text": "Bopri" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": ["Deepak starts walking straight towards east. After walking 75 metres, he turns to the left and walks 25 metres straight. Again he turns to the left, walks a distance of 40 metres straight, again he turns to the left and walks a distance of 25 metres. How far is he from the starting point ?"],
+    "options": [
+      { "text": "35 metres" },
+      { "text": "50 metres" },
+      { "text": "115 metres" },
+      { "text": "140 metres" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["A man leaves for his office from his house. He walks towards East. After moving a distance of 20 m, he turns towards South and walks 10 m. Then he walks 35 m towards the West and further 5 m towards the North. He then turns towards East and walks 15 m. What is the straight distance in metres between his initial and final positions ?"],
+    "options": [
+      { "text": "0" },
+      { "text": "5" },
+      { "text": "10" },
+      { "text": "Cannot be determined" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["Gaurav walks 20 metres towards North. He then turns left and walks 40 metres. He again turns left and walks 20 metres. Further, he moves 20 metres after turning to the right. How far is he from his original position ? (Bank P.O. 1997)"],
+    "options": [
+      { "text": "20 metres" },
+      { "text": "30 metres" },
+      { "text": "50 metres" },
+      { "text": "60 metres" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": ["Radha moves towards South-east a distance of 7 km, then she moves towards West and travels a distance of 14 m. From here, she moves towards North-west a distance of 7 m and finally she moves a distance of 4 m towards East and stood at that point. How far is the starting point from where she stood ?<i><br> (I. Tax & Central Excise, 1995)</i>"],
+    "options": [
+      { "text": "3 m" },
+      { "text": "4 m" },
+      { "text": "10 m" },
+      { "text": "11 m" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["Gopal starts from his house towards West. After walking a distance of 30 metres, he turned towards right and walked 20 metres. He then turned left and moving a distance of 10 metres, turned to his left again and walked 40 metres. He now turns to the left and walks 5 metres. Finally he turns to his left. In which direction is he walking now ?"],
+    "options": [
+      { "text": "North" },
+      { "text": "South" },
+      { "text": "East" },
+      { "text": "South-west" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": ["A rat runs 20' towards East and turns to right, runs 10' and turns to right, runs 9' and again turns to left, runs 5' and then turns to left, runs 12' and finally turns to left and runs 6'. Now, in which direction is the rat facing ? "],
+    "options": [
+      { "text": "East" },
+      { "text": "West" },
+      { "text": "North" },
+      { "text": "South" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": ["A girl leaves from her home. She first walks 30 metres in North-west direction and then 30 metres in South-west direction. Next, she walks 30 metres in South-east direction. Finally, she turns towards her house. In which direction is she moving ?"],
+    "options": [
+      { "text": "North-east" },
+      { "text": "North-west" },
+      { "text": "South-east" },
+      { "text": "South-west" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["Sanjeev walks 10 metres towards the South. Turning to the left, he walks 20 metres and then moves to his right. After moving a distance of 20 metres, he turns to the right and walks 20 metres. Finally, he turns to the right and moves a distance of 10 metres. How far and in which direction is he from the starting point ?"],
+    "options": [
+      { "text": "10 metres North" },
+      { "text": "20 metres South" },
+      { "text": "20 metres North" },
+      { "text": "10 metres South" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["Kashish goes 30 metres North, then turns right and walks 40 metres, then again turns right and walks 20 metres, then again turns right and walks 40 metres. How many metres is he from his original position ?"],
+    "options": [
+      { "text": "0" },
+      { "text": "10" },
+      { "text": "20" },
+      { "text": "40" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": [" I am facing South. I turn right and walk 20 m. Then I turn right again and walk 10 m. Then I turn left and walk 10 m and then turning right walk 20 m. Then I turn right again and walk 60 m. In which direction am I from the starting point ? (Hotel Management, 1998)"],
+    "options": [
+      { "text": "North" },
+      { "text": "North-west" },
+      { "text": "East" },
+      { "text": "North-east" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "Maria's position is shown on the diagram below by the letter M. She is facing Southeast.<br> Maria wants to walk toward point P.<br> What angle does she need to turn anticlockwise to face point P?"
+    ],
+    "options": [
+      { "text": "90°" },
+      { "text": "135°" },
+      { "text": "180°" },
+      { "text": "225°" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/1.png"
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "Zia's position is shown on the diagram below by the letter Z. He is facing Northeast.<br> He wants to walk toward point P.<br> What angle does he need to turn clockwise to face point P?"
+    ],
+    "options": [
+      { "text": "315°" },
+      { "text": "235°" },
+      { "text": "180°" },
+      { "text": "45°" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/2.png"
+  },
+  {
+    "questionNo": 23,
+    "question": [
+      "Elsa's position is shown on the diagram below by the letter M. She is facing Southwest.<br> She wants to walk toward point P.<br> What angle does she need to turn clockwise to face point P?"
+    ],
+    "options": [
+      { "text": "90°" },
+      { "text": "135°" },
+      { "text": "180°" },
+      { "text": "225°" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/3.png"
+  },
+  {
+    "questionNo": 24,
+    "question": [
+      "A pirate is standing on top of a watchtower (W), watching in all directions.<br> He starts by facing East, looking at a warehouse (H).<br> Then he turns clockwise 130° to face a bridge (B).<br> After a while, he turns anticlockwise to face a building (G) that is directly West of the tower.<br> What is the size of his turn to face G?"
+    ],
+    "options": [
+      { "text": "40°" },
+      { "text": "70°" },
+      { "text": "310°" },
+      { "text": "290°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 25,
+    "question": [
+      "A sailor is standing at the edge of a dock, initially facing North-East.<br> He makes 3 full turns clockwise.<br> Then makes 4 quarter-turns anti-clockwise.<br> In which direction is the sailor now facing?"
+    ],
+    "options": [
+      { "text": "South-East" },
+      { "text": "North-West" },
+      { "text": "South-West" },
+      { "text": "North-East" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 26,
+    "question": [
+      "A pirate is standing on the deck of his ship, initially facing South-East. He makes 7 half-turns anti-clockwise, then makes 6 quarter-turns clockwise. In which direction is the pirate now facing?"
+    ],
+    "options": [
+      { "text": "South-East" },
+      { "text": "North-West" },
+      { "text": "South-West" },
+      { "text": "North-East" }
+    ],
+    "answer": 0
+  }
+]
+
+
+
+      }
+  ]
+}
